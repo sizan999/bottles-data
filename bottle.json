@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Pink Nike Bottle",
+    "price": 250,
+    "color": "pink",
+    "weight": "200g",
+    "useTime": "6 months",
+    "image": "https://via.placeholder.com/150/FFC0CB/000000?text=Pink+Bottle"
+  },
+  {
+    "id": 2,
+    "name": "Blue Adidas Bottle",
+    "price": 300,
+    "color": "blue",
+    "weight": "250g",
+    "useTime": "1 year",
+    "image": "https://via.placeholder.com/150/0000FF/FFFFFF?text=Blue+Bottle"
+  },
+  {
+    "id": 3,
+    "name": "Black Puma Bottle",
+    "price": 280,
+    "color": "black",
+    "weight": "220g",
+    "useTime": "8 months",
+    "image": "https://via.placeholder.com/150/000000/FFFFFF?text=Black+Bottle"
+  },
+  {
+    "id": 4,
+    "name": "Green Reebok Bottle",
+    "price": 260,
+    "color": "green",
+    "weight": "240g",
+    "useTime": "10 months",
+    "image": "https://via.placeholder.com/150/008000/FFFFFF?text=Green+Bottle"
+  },
+  {
+    "id": 5,
+    "name": "White Under Armour Bottle",
+    "price": 320,
+    "color": "white",
+    "weight": "270g",
+    "useTime": "1.5 years",
+    "image": "https://via.placeholder.com/150/FFFFFF/000000?text=White+Bottle"
+  }
+]
